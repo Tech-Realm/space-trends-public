@@ -1,0 +1,87 @@
+{
+  "0.1.0": {
+    "at": "2026-12-04",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.11
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:29:11",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_bc1dc09ffa",
+        "secs": 0.2
+      },
+      {
+        "at": "2026-12-04T18:02:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_2f107b99aa",
+        "secs": 0.12
+      },
+      {
+        "at": "2026-12-04T18:02:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_e82a9f31a2",
+        "secs": 0.12
+      },
+      {
+        "at": "2026-12-04T18:02:12",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_43c6f99ced",
+        "secs": 0.13
+      },
+      {
+        "at": "2026-12-04T18:19:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_9d5e02ad35",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:19:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_f18283b9af",
+        "secs": 0.06
+      },
+      {
+        "at": "2026-12-04T18:19:09",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "read-and-verify",
+        "run": "r_282005d110",
+        "secs": 0.08
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 7,
+      "total": 7
+    },
+    "route": "read-and-verify",
+    "run": "r_282005d110",
+    "secs": 0.08,
+    "total": 2
+  }
+}

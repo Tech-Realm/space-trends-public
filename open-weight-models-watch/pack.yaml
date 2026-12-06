@@ -1,0 +1,33 @@
+name: open-weight-models-watch
+version: 0.1.0
+category: ai-training
+summary: "Know which open-weight models are worth fine-tuning today: license, size, whether it fits our Mac or a 4090, and which pack uses it, each row sourced and dated (Inkling added 2026-12-04)."
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-5-5]
+license: MIT
+rights: "Our own code and spec; third-party tools/models keep their own licenses (see refs)"
+status: tested
+proven: false
+public_candidate: true
+status_checked: 2026-12-04
+routes:
+  - id: read-and-verify
+    cost: free
+    run: "python3 code/watch_check.py code/models.md"
+    needs: {tools: [python3], env: []}
+    note: "open each source, then update the row and its checked date"
+level: L2
+outcome_id: open-weight-models-watch
+verification: L2
+outcome: "Sourced, dated watch list"
+inputs: "public sources"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + refs/refs.yaml"
+evidence: "outcome/results.json (run r_3c0d26ee14, route read-and-verify, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.22s local compute per run, API $0 (free route read-and-verify)"
+compatibility: "any machine with python3"
+paid_required: false
+own_route: read-and-verify
+authored_by: agent:content

@@ -1,0 +1,10 @@
+checks:
+  - name: rows-sourced-and-fresh
+    run: "python3 $LP_PACK_DIR/code/watch_check.py $LP_PACK_DIR/code/models.md --max-age 45"
+    expect_regex: "^[1-9]\\d* rows ok"
+  - name: stale-row-caught
+    description: "the same table 90 days later must fail"
+    run: "python3 $LP_PACK_DIR/code/watch_check.py $LP_PACK_DIR/code/models.md --max-age 45 --today 2027-03-04"
+    expect_exit: 1
+rubric:
+  - "Output matches spec/SPEC.md Goal."
